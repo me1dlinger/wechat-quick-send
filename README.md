@@ -109,6 +109,6 @@ macOS 下不依赖快捷键，直接通过 AppleScript 激活微信应用，更�
 
 ## 开源协议
 
-[MIT](./LICENSE)
+[GPLv3](./LICENSE)
 
 ---
